@@ -1,0 +1,72 @@
+{
+  "status": "passed",
+  "python_source_syntax": {
+    "work/crypto_escape_20261014/experiment.py": "6091ec7898335f8ffa05684509a0ec030cf5cc501dcb883958ec2af186651da1",
+    "work/crypto_escape_20261014/numeric_reference.py": "d1faca5a84ff8f62c8504212e5e0ee258c4a90a87defba98f0ae6a425a8ec103",
+    "work/crypto_escape_20261014/finalize_preparation.py": "5f1dc56bf428b8fb1333d3331ef29a191ba32be14b651bc68e49f0ec9e68a321",
+    "work/crypto_escape_20261014/evaluate_external.py": "56f9940958e49a361163ca87a6b27293b358671c01dce7284dd552e22a00d32b",
+    "work/crypto_escape_20261014/audit_records.py": "a6ebb9d1ad007304a801ab835b1528bf7030a1da4bedfa85c260062c400e26ef",
+    "work/crypto_escape_20261014/review/independent_records.py": "4f4e56378c2018f77535516e220bc6ba14d3979d0c63a921e81a1dff0e383c83"
+  },
+  "copies": {
+    "exact_scorer.h": {
+      "sha256": "781845de2dcf55b24ed342fb74f24590d8e6e7d33c1b78756d6cbe78defcb097",
+      "byte_identical_to_phase18": true
+    },
+    "moves.json": {
+      "sha256": "75fb40f3eccf7f41c310c588e4ea8b38da77192dd324bb11afc68ed61ff64277",
+      "byte_identical_to_phase18": true
+    },
+    "numeric_reference.py": {
+      "sha256": "d1faca5a84ff8f62c8504212e5e0ee258c4a90a87defba98f0ae6a425a8ec103",
+      "byte_identical_to_phase18": true
+    },
+    "LICENSE-CrypTool-2.txt": {
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "byte_identical_to_phase18": true
+    }
+  },
+  "new_IDP": 0,
+  "new_RNG": 0,
+  "new_truth": 0,
+  "scientific_attempts": 0,
+  "compilations": 2,
+  "mock_process_attempts": 1,
+  "mock_callbacks": 72,
+  "preflight_attempts": 2,
+  "preflight_outcomes": [
+    "interrupted_before_reservation",
+    "timed_out_after_reservation_before_compilation"
+  ],
+  "scope": "Selected old scientific plans/evaluation/manifest/sources and phase18 report/reservations/science receipt; largeCSV/publiccopies outside protected hash inventory. No old artifacts written.",
+  "compiler_version": "Apple clang version 12.0.5 (clang-1205.0.22.11)\nTarget: arm64-apple-darwin25.6.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin\n",
+  "pre_truth_revision_history": [
+    {
+      "reason": "Strengthened stop-reason/model/command/deadline/RNG audit checks before any gate; no compilation/mock/generator/search repeat",
+      "prior_source_hashes": {
+        "work/crypto_escape_20261014/experiment.py": "78769cf93230f7875c7c6b2b42b43f79ea4be7446ba33e9b2ca2e57d4e56c1e8",
+        "work/crypto_escape_20261014/numeric_reference.py": "d1faca5a84ff8f62c8504212e5e0ee258c4a90a87defba98f0ae6a425a8ec103",
+        "work/crypto_escape_20261014/finalize_preparation.py": "5f1dc56bf428b8fb1333d3331ef29a191ba32be14b651bc68e49f0ec9e68a321",
+        "work/crypto_escape_20261014/evaluate_external.py": "afc8ca2f610fb435e0f886628786e0eacc9a36423c37cc677c27042ddf606ced",
+        "work/crypto_escape_20261014/audit_records.py": "937ec5f84052f6fe916a6aab22d02a311a56fc288fc2c55751ff389e3f08b305",
+        "work/crypto_escape_20261014/review/independent_records.py": "37406cf16878c3de2d510290e305bbd3e963f749f98cff3a2c96e2e76874bc6d"
+      },
+      "at_utc": "2026-10-14T09:58:20.433546+00:00"
+    },
+    {
+      "reason": "Require both saved-record audits before any numerical reference; earlier announced hash was stale and neither reviewer approved/executed it",
+      "prior_source_hashes": {
+        "work/crypto_escape_20261014/experiment.py": "fa73e1291c12502b9790f465527e8c677965595df4e6dbac90bcef9dcc383ebb",
+        "work/crypto_escape_20261014/numeric_reference.py": "d1faca5a84ff8f62c8504212e5e0ee258c4a90a87defba98f0ae6a425a8ec103",
+        "work/crypto_escape_20261014/finalize_preparation.py": "5f1dc56bf428b8fb1333d3331ef29a191ba32be14b651bc68e49f0ec9e68a321",
+        "work/crypto_escape_20261014/evaluate_external.py": "56f9940958e49a361163ca87a6b27293b358671c01dce7284dd552e22a00d32b",
+        "work/crypto_escape_20261014/audit_records.py": "a6ebb9d1ad007304a801ab835b1528bf7030a1da4bedfa85c260062c400e26ef",
+        "work/crypto_escape_20261014/review/independent_records.py": "4f4e56378c2018f77535516e220bc6ba14d3979d0c63a921e81a1dff0e383c83"
+      },
+      "at_utc": "2026-10-14T10:01:22.524529+00:00",
+      "new_IDP": 0,
+      "new_RNG": 0,
+      "new_truth": 0
+    }
+  ]
+}

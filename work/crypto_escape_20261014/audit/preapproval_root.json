@@ -1,0 +1,16 @@
+{
+  "status": "root_pretruth_approved",
+  "reviewed_at_utc": "2026-10-14T10:02:16.820597+00:00",
+  "plan_sha256": "280d88826f46782a6b4e7b78a3787dc2192add244ab076b8f3a0ea79ba4da439",
+  "resources_checked": 37,
+  "selected_prior_hashes_checked": 34,
+  "root_approved": true,
+  "independent_approval_still_required": true,
+  "new_IDP": 0,
+  "new_RNG": 0,
+  "new_truth": 0,
+  "scope": "Paired4case synthetic K2 experiment, same assigned ceilings and actual expenditures separate; no padding or repeated converged neighborhoods. Pools/segments/seeds fixed before truth. Main8 versus privileged8 separately. Exact objective/sourcecatalogue and numericalreference inherited byte-identical resources.",
+  "failure_coverage": "Prefix/upper bounds for scientific calls and RNG failures; post-exit guard and resource hashes. First technical failure stops without scientific retry. References require both recorded-data audits.",
+  "preparation_failures": "One syntax failure,two preflights interrupted/timedout;2C++compilations,1mechanical suite16fixtures72callbacks; all0IDP/RNG/truth. One root stale-resource rejection before final hash, no prior gate.",
+  "limitations": "Selected protection34prior artifacts plus37resources, not universal checksum of oldCSV/publiccopies. Literary corpora known, geometry/convention known; no historicalcipher/plaintext claim."
+}

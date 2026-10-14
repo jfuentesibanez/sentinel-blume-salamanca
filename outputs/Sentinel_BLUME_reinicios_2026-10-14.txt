@@ -1,0 +1,80 @@
+SENTINEL — BLUME SALAMANCA — REINICIOS INDEPENDIENTES
+14 de octubre de 2026
+
+Resultado: los reinicios no demostraron una ventaja de recuperación en este ensayo. B y R obtuvieron 0/4 casos con la K2 verdadera en el archivo final de cinco claves, 0/4 con K2 alguna vez puntuada y 0/4 con K2 como estado final. Los cuatro pares dieron «ninguna política recupera». El criterio de señal útil fijado antes de generar verdad no se cumplió.
+
+R hizo nueve reinicios y usó trece inicios dentro de cuatro casos. B usó cuatro inicios, compartidos con el primer inicio de cada R. Son cuatro comparaciones pareadas, con episodios anidados; no ocho búsquedas principales IID ni trece casos independientes. Los ocho positivos privilegiados recuperaron K2, por separado: son clones B/R sobre cuatro casos y no recuperación desde azar.
+
+Qué cambió respecto a la prueba anterior
+Se compararon dos políticas sobre cuatro casos sintéticos nuevos, sin ampliar el panel conocido de fase 18. B evalúa los 16.649 movimientos fuente desde un ancla fija y, si completa el barrido, adopta su mejor mejora estricta. B termina después de un barrido completo sin mejora aceptable. R aplica la misma regla, pero al converger toma el siguiente inicio de un pool reservado si queda otro barrido. El reinicio puntúa y cambia el estado actual aunque su puntuación sea inferior; el archivo top5 sigue siendo global para el brazo.
+
+Se mantuvieron el objetivo entero binary32 IDP, la EPS racional de 1e-12, el orden fuente, el primer movimiento entre los mejores empatados y el archivo por numerador descendente y clave lexicográfica. No se admitió el mejor candidato de un barrido parcial. No hubo shuffle de movimientos, caché, población, relleno deliberado ni parada por reconocimiento del éxito. R cambia de inicio; este ensayo no demuestra una ruta que salga de una misma cuenca.
+
+Se conocían anchuras 20/25, longitudes 615/160, convención 0 y modelo lingüístico. Se buscó sólo la K2 numérica inversa. No se recuperaron K1 ni el plaintext histórico.
+
+Reserva antes de verdad
+Cuatro semillas de planta nuevas y cuarenta semillas de inicio quedaron fijadas antes de generar claves. Los cuarenta inicios se generaron antes de la primera búsqueda mediante shuffle de la identidad de 25 columnas y streams mt19937_64 separados, sin selección por puntuación, Hamming, clave o éxito y sin redibujar. Los inicios no usados se conservaron y cuentan en el coste RNG. Son streams seudoaleatorios, no muestras físicas IID.
+
+Las ventanas de 775 caracteres normalizados fueron DE[7661,8436), DE[8436,9211), FR[1550,2325) y FR[3131,3906), con offsets desde 0 e intervalos semiabiertos. Se escogieron por primer hueco usando extremos y longitudes, incluida la exclusión de las plantas de fase 18. Son disjuntas de las plantas anteriores documentadas bajo esa normalización. Los modelos y los holdouts literarios ya habían sido analizados; no son corpus nuevos, muestras IID o textos comerciales de 1937. La reserva no acredita ausencia de otros usos o normalizaciones sin documentar. El scanner de semillas cubrió metadatos y fuentes de los artefactos científicos locales declarados, con cero coincidencias de uso previo; no prueba ausencia de usos sin registrar.
+
+Resultados principales por caso
+Caso | B IDP | barridos B | R IDP | barridos R | inicios R | reinicios R | K2 final top5 B/R
+01 DE | 66.597 | 4 | 166.493 | 10 | 3 | 2 | no/no
+02 DE | 66.597 | 4 | 166.493 | 10 | 3 | 2 | no/no
+03 FR | 33.299 | 2 | 166.494 | 10 | 4 | 3 | no/no
+04 FR | 49.948 | 3 | 166.493 | 10 | 3 | 2 | no/no
+
+Las cuatro rutas B terminaron por converged tras un barrido completo sin mejora aceptable. Las cuatro R terminaron por sweep_limit al completar diez barridos globales por brazo. Hubo 13 barridos completos B y 40 R, sin parciales ni cortes por tiempo en las principales. R observó convergencias y continuó con el pool; no alcanzó el tope de llamadas. El motivo físico de parada y las convergencias observadas se conservan por separado en los recibos.
+
+La puntuación máxima del archivo R fue mayor que la de B en los casos 02, 03 y 04 e igual en 01. Es una mejora descriptiva del objetivo lingüístico dentro del caso, sin recuperación de K2. En los checkpoints de llamadas asignadas se arrastró la última salida guardada de una ruta normalmente detenida, con la marca carry_forward y cero puntuaciones nuevas; ese arrastre no equivale a llamadas ejecutadas. Los Hamming iniciales y mínimos se midieron externamente después de auditar los registros; no son distancia del grafo de movimientos ni criterio de selección.
+
+Positivos, fuera del denominador principal
+Hubo ocho controles: B y R parten del mismo H2 por caso, la inversa verdadera con intercambio de posiciones 0/1. Cada uno completó un barrido y gastó 16.650 IDP. Los ocho puntuaron K2, la dejaron en rango 1 del archivo y la adoptaron como estado final: 8/8. La adopción ocurre al completar el barrido, en la llamada 16.650, y la parada es call_limit. No se hizo un barrido posterior a la adopción y no se observó convergencia en estos controles; no acreditan estabilidad.
+
+Los positivos no se seleccionaron ni usaron como puerta para continuar las principales. R recibió además el tail reservado de nueve inicios, pero el límite de un barrido no permitió reiniciar. Validan la recuperación del primer episodio privilegiado y los pares de pool/archivo, no la transición de reinicio. Esa transición se comprobó con mocks mecánicos separados.
+
+Presupuesto fijado y coste real
+Cada brazo principal tuvo el mismo techo asignado de 166.500 IDP y diez barridos; la igualdad es de techo, no de consumo real. B paró al converger y R gastó más llamadas en otros inicios. No se puntuaron estados adicionales para igualar los consumos.
+
+Concepto | IDP reales
+Principales B | 216.441
+Principales R | 665.973
+Principales total | 882.414
+Positivos privilegiados | 133.200
+Referencias numéricas | 32
+Total conocido | 1.015.646
+
+R gastó 449.532 IDP más que B, unas 3,08 veces su coste principal. El techo total anterior a verdad fue 1.465.232 IDP: 1.332.000 principales, 133.200 positivos y 32 referencias. No hubo backend legacy. Las referencias repuntúan la primera y última clave ya puntuada de los dieciséis perfiles mediante enumeración directa de offsets; se cobran aparte y no producen trayectorias nuevas.
+
+Se conservaron 44 invocaciones/streams RNG —cuatro plantas y cuarenta inicios— y 1.592 llamadas al motor, marcadas antes de ejecutarse. La preparación hizo dos compilaciones y una sola suite de dieciséis controles mecánicos, con 72 callbacks y cero IDP/RNG/verdad. No se repitió esa suite durante las auditorías ni después de los resultados.
+
+El reloj científico original fue 600 s, iniciado antes de la primera tentativa de generar verdad, con deadlines monotónico y wall persistidos y sin reinicio. Las rutas y la generación terminaron a+55,933s. Las referencias y la evaluación externa terminaron bajo la misma puerta temporal de 600 s; el cierre registra la evaluación a +277,615 s del inicio original. No hubo fallo de ruta, guard_stop, barrido parcial o cambio de techo después de los resultados. El runner observó 207.442.765 bytes al cerrar rutas, antes de recibos posteriores; no es una medida final universal del directorio. El límite de disco era 512 MiB, con 1 MiB reservado para cierre, y no se activó el guard de disco.
+
+Auditoría y límites de protección
+Raíz y otro agente aprobaron plan y recursos por hash antes de verdad. Dos auditorías distintas reconstruyeron los dieciséis registros y 1.015.614 filas sin puntuar, generar RNG o abrir verdad. Comprobaron anclas, movimientos, numeradores repetidos, barridos, adopciones, reinicios, archivo global, cortes y costes. Las 32 referencias numéricas concordaron con el cálculo directo. Sólo entonces se abrió la verdad para una única evaluación externa, con cero nuevas puntuaciones, RNG o solvers.
+
+El manifest de rutas conserva los placeholders iniciales reference_calls_started=0 y truth_evaluated=false. No se reescribió para el cierre externo: audit/numeric_receipt.json es la autoridad canónica de las 32 referencias, y evaluation.json/evaluation_attempt.json acreditan la única evaluación de verdad ya terminada. El coste final procede de esos recibos, no del placeholder de referencias.
+
+El aislamiento fue de código y entradas: el solver recibió modelo, ciphertexts, pool, geometría y límites; plantas/verdad quedaron separadas de su directorio de ejecución. No se afirma una frontera de permisos del sistema operativo.
+
+El inventario sellado contiene 37 recursos y 34 archivos previos seleccionados: fuentes, planes, evaluaciones, recibos y el informe anterior. Las fuentes heredadas del scorer y del catálogo conservaron sus bytes. La protección por hash es ese inventario concreto; no cubre todos los CSV, todas las copias públicas o todo ROOT. Las fases anteriores no se modificaron.
+
+Errores de preparación conservados
+Antes de la puerta científica hubo un error de sintaxis corregido, un preflight interrumpido antes de reservar y otro que agotó 150 s después de guardar la primera reserva, antes de compilar o ejecutar mocks. El primer preflight no registró el hash inicial de su fuente; esa limitación consta en su recibo. Después se acotó el inventario de protección y se completó la preparación sin sustituir la reserva.
+
+Una comprobación raíz también rechazó un hash obsoleto mientras se cerraba la puerta que exige ambas auditorías antes de las referencias. No creó aprobación ni puerta científica. Las revisiones se documentaron y el plan final volvió a verificarse antes de generar verdad. Estos errores y revisiones añadieron cero IDP, RNG o verdad; no motivaron una nueva ejecución del panel. La ampliación explícita de diez minutos fue sólo para preparación, sin cambiar semillas, casos, techo científico o reloj de ejecución.
+
+Interpretación y cierre
+En este panel, los reinicios exploraron más estados y mejoraron el objetivo del archivo en tres casos, pero no demostraron ventaja de recuperación: ninguna política puntuó la K2 verdadera. Los positivos muestran recuperación desde cuatro comienzos muy cercanos y privilegiados, duplicados entre políticas. No permiten afirmar recuperación desde azar, estabilidad tras adopción o superioridad general.
+
+Los ceros no prueban imposibilidad, no rechazan la doble transposición y no descifran el telegrama BLUME. El resultado queda limitado a cuatro casos sintéticos, modelos literarios ya analizados, geometría conocida, objetivo y política fijados. Este ensayo está cerrado. No se autorizan nuevos reinicios, otra política, más semillas, extensión de presupuesto o nuevas búsquedas por este informe.
+
+Este informe se elaboró leyendo sólo metadatos, recibos y resultados ya evaluados: cero IDP/RNG/solvers nuevos, sin releer CSV ni repetir auditorías. No hubo consultas históricas, mensajes, cambios de cuentas, cambios del estado global o publicación en esta redacción.
+
+Recibos principales
+work/crypto_escape_20261014/plan.json SHA256 280d88826f46782a6b4e7b78a3787dc2192add244ab076b8f3a0ea79ba4da439
+work/crypto_escape_20261014/manifest.json SHA256 c1ba229965c3a334d3b2e66719da6c98d2623f42e10c66cff60bb64fc3c73c4c
+work/crypto_escape_20261014/evaluation.json SHA256 5d07ced05c973755a389127805a1baa27db00b89dce853f68a6074d225ae88b0
+work/crypto_escape_20261014/audit/records_root.json SHA256 f4faf6ae29d05b96b040548505beaa5cc08d0a50aceb8876dcbae1b5cd4c41df
+work/crypto_escape_20261014/review/records_independent.json SHA256 014c3738148140618d07843f1d16840cd9029d3728d425438c06bc6a321e5cbf
+work/crypto_escape_20261014/audit/numeric_receipt.json SHA256 602a8d7b93e9a5c99fec4e1071af617d71e763e1940330f04e00ad56fc1ef34b

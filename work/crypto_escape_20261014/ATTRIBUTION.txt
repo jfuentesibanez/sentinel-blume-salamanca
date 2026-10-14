@@ -1,0 +1,6 @@
+CrypTool2 movement generation: CrypTool2 Team, Apache2.0, source pinned at bbcc87bb77f9b3f83c4ded7cb563029b0fbb081c; https://github.com/CrypToolProject/CrypTool-2
+Reads unchanged source_moves.h, ict_search.h and crypto primitives of earlier phases.
+exact_scorer.h, moves.json, numeric_reference.py and LICENSE copied byte-identically from phase18. Literary models and holdouts have separate prior provenance/terms.
+New Core implements B fixed-anchor best strict improvement and R next independent start on complete convergence. No move-order shuffle, target input, score cache or success stopping. This is synthetic K2 policy research; it does not reproduce the full Lasry attack or decrypt BLUME.
+
+The separate generate.cpp adds counted URBG instrumentation to the unchanged std::shuffle and mt19937_64 algorithm. Each stream and engine call is marked before it starts; engine cap10000 per invocation. Instrumentation performs no new RNG calls.

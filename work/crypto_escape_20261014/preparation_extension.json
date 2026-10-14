@@ -1,0 +1,12 @@
+{
+  "status": "explicit_parent_authorization_received_before_extension",
+  "received_at_utc": "2026-10-14T09:52:07.699183+00:00",
+  "authorization": "Root authorized10additional minutes ONLY for preparation, with0IDP/RNG/truth before scientific execution; reservations and scientific ceilings fixed.",
+  "original_preparation_minutes": 30,
+  "additional_preparation_minutes": 10,
+  "scientific_IDP_ceiling_unchanged": 1465232,
+  "scientific_seconds_ceiling_unchanged": 600,
+  "new_IDP": 0,
+  "new_RNG": 0,
+  "new_truth": 0
+}

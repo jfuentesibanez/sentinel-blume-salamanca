@@ -12,19 +12,32 @@ A [later item note](outputs/Sentinel_BLUME_tomos_Anuario_1936_2026-10-03.txt) re
 T.1, T.3 and T.4. Their Salamanca coverage and telegraphic-address fields remain
 unverified; no original pages were read. A bibliographic inquiry draft remains unsent.
 
-**Status, 3 October 2026: unsolved.** No verified historical plaintext, key or
-identification of BLUME. **Phase 18 is the latest completed experiment.**
-Eight uniform-shuffle pseudorandom starts, nested on four fresh synthetic cases,
-produced **0/8** exact K2 findings with fixed-neighbourhood best-improvement B:
-none scored K2, retained it in the final top five or ended at it. Four separate
-privileged Hamming-2 controls did all three in **4/4**. Known widths, convention
-and literary models were supplied; K1 and historical plaintext were not recovered.
+**Status, 14 October 2026: unsolved.** No verified historical plaintext, key or
+identification of BLUME. The latest completed experiment compares convergent B
+with independent-start R on **four paired fresh synthetic cases**. Exact K2 in
+the final top five was **B 0/4, R 0/4**; eight privileged H2 control profiles,
+paired B/R on four planted cases, succeeded in **8/8** for top-five retention
+and final current. These controls stopped at the call limit without a later
+stability sweep. The predefined
+recovery-signal criterion was not met.
 
-All eight main routes stopped as converged after complete sweeps, without call
-or time cuts or partial sweeps. The known phase 18 cost is **549,453 IDP calls**:
-482,829 main, 66,600 positives and 24 charged numerical references. The result
-is limited to these starts, cases, objective and policy; it is neither a language
-rate nor a proof of global impossibility or an explanation of phase 14.
+Both main arms had the same assigned ceiling of 166,500 IDP per case; actual
+costs differed: B **216,441**, R **665,973**. R used 13 starts and nine restarts.
+The total known cost is **1,015,646 IDP = 882,414 main + 133,200 positives + 32
+numerical references**. Generation used 44 reserved RNG streams, 1,592 engine
+calls; preparation used 72 mock callbacks with zero IDP/RNG. The scientific attempt is
+closed, without technical failure, partial sweeps or budget extension.
+
+R takes the next pre-generated independent start after complete convergence.
+It does not demonstrate a path out of the same basin. Within a sweep only strict
+improvements are admitted; a restart can lower the current score while preserving
+the global archive. The
+result is exploratory, under known geometry and fixed literary models; it is
+not general superiority, a language rate, K1 recovery or historical decipherment.
+Read the [14 October report](outputs/Sentinel_BLUME_reinicios_2026-10-14.txt),
+[audited evaluation](work/crypto_escape_20261014/evaluation.json) and
+[scientific closeout](work/crypto_escape_20261014/audit/scientific_closeout.json).
+Phase 18 and all earlier experiments remain frozen with their original scopes.
 
 Phases 16/17 remain frozen. Phase 16's privileged Hamming-4/8 starts gave B 8/8
 versus immediate-update A 6/8, with about 20% more main calls for B and 799,212
@@ -56,7 +69,8 @@ notice was read. This adds no historical identity or cryptanalytic experiment.
 1. [Context for Claude and other collaborators](docs/CONTEXT_FOR_CLAUDE.md): the
    case, established facts, open questions and the most useful next tasks.
 2. [Current research status](docs/STATUS.md): results and limits of the latest phases.
-3. [Latest experiment report, in Spanish](outputs/Sentinel_BLUME_fase18_2026-10-03.txt);
+3. [Latest experiment report, in Spanish](outputs/Sentinel_BLUME_reinicios_2026-10-14.txt);
+   [earlier phase 18 report](outputs/Sentinel_BLUME_fase18_2026-10-03.txt);
    [saved-path reading](outputs/Sentinel_BLUME_fase17_2026-10-03.txt) and
    [earlier privileged experiment](outputs/Sentinel_BLUME_fase16_2026-10-03.txt).
 4. [Sources and archival references](docs/SOURCES.md).
@@ -213,3 +227,21 @@ review checksum is preserved as [claude_review_20261003_file_hashes.json](proven
 The phase 18 addition has a separate [inventory](provenance/phase18_source_inventory.jsonl)
 and [update record](provenance/phase18_update.json). The preceding 1,081-entry
 checksum is preserved byte for byte as [phase18_file_hashes.json](provenance/phase18_file_hashes.json).
+
+The 14 October restart addition has a separate [inventory](provenance/restarts_20261014_source_inventory.jsonl)
+and [update record](provenance/restarts_20261014_update.json). Its original 1,241-entry
+checksum is preserved byte for byte as [restarts_20261014_file_hashes.json](provenance/restarts_20261014_file_hashes.json).
+The new public check reads selected hashes and audited metadata bindings only:
+
+```sh
+python3 tools/recheck_restarts_20261014.py
+```
+
+It performs zero RNG, IDP, solver runs or CSV-row replay. It does not repeat the
+32 numerical references or either saved-record audit. `manifest.reference_calls_started`
+remained the initial placeholder 0; the canonical reference cost is 32 in
+`audit/numeric_receipt.json`, the final evaluation and scientific closeout.
+Local executable and reservation/protection/preflight ledger bytes are referenced
+by hash, without being required for this public check. The clone supports this
+metadata check and preserves selected evidence; it does not claim a complete
+portable numerical rerun with every original resource or compiled binary.

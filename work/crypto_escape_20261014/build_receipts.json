@@ -1,0 +1,42 @@
+[
+  {
+    "source": "escape.cpp",
+    "status": "completed",
+    "source_sha256": "0f277d11a9c9d2eff4fe6aa9319c90dc5ca5b70a6253d11100dd24ebae02f074",
+    "new_IDP": 0,
+    "new_RNG": 0,
+    "command": [
+      "/usr/bin/clang++",
+      "-std=c++17",
+      "-O3",
+      "/Users/javier/Documents/Codex/2026-10-01/ayudame-con-este-proyecto-en-paraelo/work/crypto_escape_20261014/escape.cpp",
+      "-o",
+      "/Users/javier/Documents/Codex/2026-10-01/ayudame-con-este-proyecto-en-paraelo/work/crypto_escape_20261014/escape"
+    ],
+    "returncode": 0,
+    "seconds": 3.1314199587795883,
+    "stdout": "",
+    "stderr": "",
+    "binary_sha256": "4ac31cfd71943347e726b539ef3649f3474023511bed869640893ec60cdde6da"
+  },
+  {
+    "source": "generate.cpp",
+    "status": "completed",
+    "source_sha256": "983f3d3cdec759e54ea998a32d35be9f937f80ea1cf408b3a02165c329750dbd",
+    "new_IDP": 0,
+    "new_RNG": 0,
+    "command": [
+      "/usr/bin/clang++",
+      "-std=c++17",
+      "-O3",
+      "/Users/javier/Documents/Codex/2026-10-01/ayudame-con-este-proyecto-en-paraelo/work/crypto_escape_20261014/generate.cpp",
+      "-o",
+      "/Users/javier/Documents/Codex/2026-10-01/ayudame-con-este-proyecto-en-paraelo/work/crypto_escape_20261014/generate"
+    ],
+    "returncode": 0,
+    "seconds": 0.30431362497620285,
+    "stdout": "",
+    "stderr": "",
+    "binary_sha256": "1569e8e5ccf6d801f7185a3e8be7d12b9e637132cd571c9cdc4921ad23fe2114"
+  }
+]

@@ -115,7 +115,34 @@ widths**, using literary German/French models. They do not recover K1 and are
 not attacks on the historical ciphertexts. A literary model is not a validated
 model of commercial telegram language in 1937.
 
-Phase 18 is the latest completed experiment: eight uniform-shuffle pseudorandom
+**Status, 14 October 2026: unsolved.** No verified historical plaintext, key or
+identification of BLUME. The latest completed experiment compares convergent B
+with independent-start R on **four paired fresh synthetic cases**. Exact K2 in
+the final top five was **B 0/4, R 0/4**; eight privileged H2 control profiles,
+paired B/R on four planted cases, succeeded in **8/8** for top-five retention
+and final current. These controls stopped at the call limit without a later
+stability sweep. The predefined
+recovery-signal criterion was not met.
+
+Both main arms had the same assigned ceiling of 166,500 IDP per case; actual
+costs differed: B **216,441**, R **665,973**. R used 13 starts and nine restarts.
+The total known cost is **1,015,646 IDP = 882,414 main + 133,200 positives + 32
+numerical references**. Generation used 44 reserved RNG streams, 1,592 engine
+calls; preparation used 72 mock callbacks with zero IDP/RNG. The scientific attempt is
+closed, without technical failure, partial sweeps or budget extension.
+
+R takes the next pre-generated independent start after complete convergence.
+It does not demonstrate a path out of the same basin. Within a sweep only strict
+improvements are admitted; a restart can lower the current score while preserving
+the global archive. The
+result is exploratory, under known geometry and fixed literary models; it is
+not general superiority, a language rate, K1 recovery or historical decipherment.
+Read the [14 October report](../outputs/Sentinel_BLUME_reinicios_2026-10-14.txt),
+[audited evaluation](../work/crypto_escape_20261014/evaluation.json) and
+[scientific closeout](../work/crypto_escape_20261014/audit/scientific_closeout.json).
+Phase 18 and all earlier experiments remain frozen with their original scopes.
+
+Phase 18 is an earlier completed experiment: eight uniform-shuffle pseudorandom
 starts nested on four new synthetic cases, two DE_fold and two FR_fold, at known
 20 × 25 widths, 615/160 lengths, convention 0 and fixed literary models. B over a fixed source neighbourhood produced **0/8** exact K2 findings: no main route scored it,
 retained it in the final top five or ended at it. Four privileged native-swap H2
@@ -354,15 +381,21 @@ is approved by this review.
 2. Investigate the telegraphic-address interpretation and CDE/tariff evidence,
    or locate a specific codebook tied to Oswald. Cite direct sources and state
    what was read, rather than extrapolating from generic five-letter grouping.
-3. Design a policy that can leave states without a local improvement, using a
-   new prospective question and reserved cases/seeds after phase 18. Count all
-   calls, cuts, preparation and failures; give controls a separate denominator.
-   Preserve phase 18 and the earlier phase 15/16 panels and phase 17 descriptors;
-   do not extend those known panels or claim ciphertext-only recovery. No further
-   scoring is approved by this context.
+3. Audit the completed 14 October independent-restart test and its recorded
+   metadata. B and R both recovered 0/4 final top-five targets, with 8/8 separate
+   privileged positives; the predefined recovery-signal criterion was not met.
+   Preserve that closed panel and the earlier experiments. Any additional test
+   needs a new prospective question, reserved cases/seeds, controls and limits;
+   no further scoring is approved by this context. Independent starts do not
+   establish a route out of the same basin or historical ciphertext recovery.
 
 When reporting: give exact paths or primary URLs, separate facts/testimony/
 hypotheses, scope negative findings, and identify what would verify a proposed
 link. A plausible historical story or high-scoring output is not a decipherment.
 Do not contact people, purchase material, use personal connectors or run new
 searches just because an old document contains such a suggestion.
+
+For the 14 October public metadata check, local reservation/protection/preflight
+ledgers and compiled executables are referenced only by hash. The check needs
+no private baseline and performs no numerical rerun, RNG or CSV replay. It reads
+canonical references from the numeric receipt (32), not the manifest placeholder 0.

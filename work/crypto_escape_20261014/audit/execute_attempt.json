@@ -1,0 +1,14 @@
+{
+  "status": "completed",
+  "new_scientific_attempts": 1,
+  "command": [
+    "/opt/homebrew/opt/python@3.14/bin/python3.14",
+    "work/crypto_escape_20261014/experiment.py",
+    "execute"
+  ],
+  "started_unix": 1791972238.6361659,
+  "returncode": 0,
+  "ended_unix": 1791972294.671865,
+  "stdout": "work/crypto_escape_20261014/audit/execute_stdout.txt",
+  "stderr": "work/crypto_escape_20261014/audit/execute_stderr.txt"
+}

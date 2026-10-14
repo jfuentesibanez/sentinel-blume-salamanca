@@ -1,0 +1,8 @@
+{
+  "status": "started",
+  "source_sha256": "4f4e56378c2018f77535516e220bc6ba14d3979d0c63a921e81a1dff0e383c83",
+  "read_audit_seconds": 120,
+  "new_IDP": 0,
+  "new_RNG": 0,
+  "truth_read": false
+}

@@ -1,12 +1,31 @@
-# Research status — 3 October 2026
+# Research status — 14 October 2026
 
-**No verified historical plaintext, key or BLUME identity.** Phase 18 is the
-latest experiment: fixed-neighbourhood B found exact K2 in 0/8 main starts,
-nested on four new synthetic cases; four separate privileged H2 controls
-succeeded in 4/4. Known geometry, convention and models were supplied. All main
-routes converged without time/call cuts, at 549,453 known IDP including positives
-and numerical references. The result is confined to this panel and policy.
-Earlier phases and their scopes remain preserved.
+**Status, 14 October 2026: unsolved.** No verified historical plaintext, key or
+identification of BLUME. The latest completed experiment compares convergent B
+with independent-start R on **four paired fresh synthetic cases**. Exact K2 in
+the final top five was **B 0/4, R 0/4**; eight privileged H2 control profiles,
+paired B/R on four planted cases, succeeded in **8/8** for top-five retention
+and final current. These controls stopped at the call limit without a later
+stability sweep. The predefined
+recovery-signal criterion was not met.
+
+Both main arms had the same assigned ceiling of 166,500 IDP per case; actual
+costs differed: B **216,441**, R **665,973**. R used 13 starts and nine restarts.
+The total known cost is **1,015,646 IDP = 882,414 main + 133,200 positives + 32
+numerical references**. Generation used 44 reserved RNG streams, 1,592 engine
+calls; preparation used 72 mock callbacks with zero IDP/RNG. The scientific attempt is
+closed, without technical failure, partial sweeps or budget extension.
+
+R takes the next pre-generated independent start after complete convergence.
+It does not demonstrate a path out of the same basin. Within a sweep only strict
+improvements are admitted; a restart can lower the current score while preserving
+the global archive. The
+result is exploratory, under known geometry and fixed literary models; it is
+not general superiority, a language rate, K1 recovery or historical decipherment.
+Read the [14 October report](../outputs/Sentinel_BLUME_reinicios_2026-10-14.txt),
+[audited evaluation](../work/crypto_escape_20261014/evaluation.json) and
+[scientific closeout](../work/crypto_escape_20261014/audit/scientific_closeout.json).
+Phase 18 and all earlier experiments remain frozen with their original scopes.
 
 | Area | What is established | What remains open |
 | --- | --- | --- |
@@ -17,12 +36,12 @@ Earlier phases and their scopes remain preserved.
 | German documents | Bounded ADAP readings supply January 1937 context | Direct Oswald/BLUME transaction or current document signatures |
 | Kent | Serial 643 → T120/296, p. 778; serial 3176 → T120/1594, p. 793; volume III, 1966 | Roll access, target frames and current archival signatures |
 | Codebook | Cde in T2 matches the administrative CDE category in the Madrid 1932 regulations | Specific codebook, applicable route tariff or a code request tied to Oswald |
-| Synthetic K2 | Phase 18: B 0/8 main uniform-shuffle starts on four cases; H2 positives 4/4 separately. Earlier phase 16: B 8/8 versus A 6/8 privileged starts | Other starts/policies and suitability for historical use |
+| Synthetic K2 | 14 October: B 0/4 and R 0/4 in final top five on four paired cases; privileged B/R positives 8/8 separately. Phase 18/16 remain earlier scoped records | Other prospective panels/policies and suitability for historical use |
 | Saved paths | Phase 17: both selected final A keys are strict source-neighbourhood maxima; no recorded direct join to B | Other routes, broader attraction and a global barrier |
 | Digital access | Phase 16 accessed the public Internet Archive catalogue API | A verified object for T120/296 or T120/1594 and the target frames |
 | BOE nominal search | Phase 17: three query texts, two web calls, zero original documents opened | BLUME identity and historical-corpus coverage |
 
-## Latest experiment: uniform-shuffle starts
+## Earlier completed experiment: phase 18 uniform-shuffle starts
 
 Phase 18 reserved four new planted cases, two DE_fold and two FR_fold, at
 known widths 20 × 25, lengths 615/160 and convention 0. Each has two starts from
@@ -368,3 +387,12 @@ not establish absence elsewhere or complete holdings. No original pages were
 read; Salamanca coverage, telegraphic fields and BLUME remain unverified.
 The [own item note](../outputs/Sentinel_BLUME_tomos_Anuario_1936_2026-10-03.txt) records the staged limits and separate index queries.
 A [bibliographic inquiry draft](../work/anuario_pages_20261003/borrador_consulta_BNE_1936.txt) is saved but was not sent. No new cryptanalytic phase follows.
+
+## Metadata publication check — 14 October
+
+The restart helper checks explicit selected hashes and the audited manifest,
+evaluation, closeout and receipt bindings. It runs no RNG, scorer or solver and
+replays no CSV rows. The 32 reference calls are bound to the canonical numeric
+receipt and final evaluation; the manifest's unchanged placeholder 0 is not a
+final cost ledger. Private/local baselines and compiled binaries are references
+only, so the public metadata check does not claim complete numerical reproducibility.

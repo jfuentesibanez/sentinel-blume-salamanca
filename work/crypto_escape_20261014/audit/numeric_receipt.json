@@ -1,0 +1,170 @@
+{
+  "status": "passed",
+  "manifest_sha256": "c1ba229965c3a334d3b2e66719da6c98d2623f42e10c66cff60bb64fc3c73c4c",
+  "exact_calls_started": 32,
+  "results": [
+    {
+      "profile_id": "case01_B",
+      "call": 1,
+      "numerator": -17779109078
+    },
+    {
+      "profile_id": "case01_B",
+      "call": 66597,
+      "numerator": -16259724346
+    },
+    {
+      "profile_id": "case01_R",
+      "call": 1,
+      "numerator": -17779109078
+    },
+    {
+      "profile_id": "case01_R",
+      "call": 166493,
+      "numerator": -16739682295
+    },
+    {
+      "profile_id": "case02_R",
+      "call": 1,
+      "numerator": -16385642332
+    },
+    {
+      "profile_id": "case02_R",
+      "call": 166493,
+      "numerator": -16309321393
+    },
+    {
+      "profile_id": "case02_B",
+      "call": 1,
+      "numerator": -16385642332
+    },
+    {
+      "profile_id": "case02_B",
+      "call": 66597,
+      "numerator": -16236683868
+    },
+    {
+      "profile_id": "case03_B",
+      "call": 1,
+      "numerator": -15924682381
+    },
+    {
+      "profile_id": "case03_B",
+      "call": 33299,
+      "numerator": -15698642585
+    },
+    {
+      "profile_id": "case03_R",
+      "call": 1,
+      "numerator": -15924682381
+    },
+    {
+      "profile_id": "case03_R",
+      "call": 166494,
+      "numerator": -15793379545
+    },
+    {
+      "profile_id": "case04_R",
+      "call": 1,
+      "numerator": -15659527161
+    },
+    {
+      "profile_id": "case04_R",
+      "call": 166493,
+      "numerator": -15582681100
+    },
+    {
+      "profile_id": "case04_B",
+      "call": 1,
+      "numerator": -15659527161
+    },
+    {
+      "profile_id": "case04_B",
+      "call": 49948,
+      "numerator": -15521071885
+    },
+    {
+      "profile_id": "case01_positive_B",
+      "call": 1,
+      "numerator": -14986192640
+    },
+    {
+      "profile_id": "case01_positive_B",
+      "call": 16650,
+      "numerator": -17279387410
+    },
+    {
+      "profile_id": "case01_positive_R",
+      "call": 1,
+      "numerator": -14986192640
+    },
+    {
+      "profile_id": "case01_positive_R",
+      "call": 16650,
+      "numerator": -17279387410
+    },
+    {
+      "profile_id": "case02_positive_R",
+      "call": 1,
+      "numerator": -14748387486
+    },
+    {
+      "profile_id": "case02_positive_R",
+      "call": 16650,
+      "numerator": -15631616891
+    },
+    {
+      "profile_id": "case02_positive_B",
+      "call": 1,
+      "numerator": -14748387486
+    },
+    {
+      "profile_id": "case02_positive_B",
+      "call": 16650,
+      "numerator": -15631616891
+    },
+    {
+      "profile_id": "case03_positive_B",
+      "call": 1,
+      "numerator": -14694854571
+    },
+    {
+      "profile_id": "case03_positive_B",
+      "call": 16650,
+      "numerator": -15305346273
+    },
+    {
+      "profile_id": "case03_positive_R",
+      "call": 1,
+      "numerator": -14694854571
+    },
+    {
+      "profile_id": "case03_positive_R",
+      "call": 16650,
+      "numerator": -15305346273
+    },
+    {
+      "profile_id": "case04_positive_R",
+      "call": 1,
+      "numerator": -14498418687
+    },
+    {
+      "profile_id": "case04_positive_R",
+      "call": 16650,
+      "numerator": -15244321398
+    },
+    {
+      "profile_id": "case04_positive_B",
+      "call": 1,
+      "numerator": -14498418687
+    },
+    {
+      "profile_id": "case04_positive_B",
+      "call": 16650,
+      "numerator": -15244321398
+    }
+  ],
+  "new_RNG": 0,
+  "legacy_calls": 0,
+  "truth_read": false
+}

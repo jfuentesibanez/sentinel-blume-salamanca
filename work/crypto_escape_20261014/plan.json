@@ -1,0 +1,275 @@
+{
+  "status": "prepared_requires_root_and_independent_approval",
+  "question": "At equal assigned objective-call ceilings, does R reallocating remaining budget to independent starts after local convergence improve exact K2 archive recovery compared with convergent B on four new reserved synthetic cases?",
+  "cases": [
+    {
+      "input_id": "case01",
+      "case_id": "de_fold_20x25_2026101401",
+      "plant_seed": 2026101401,
+      "window": {
+        "language_model": "de_fold",
+        "start": 7661,
+        "end": 8436
+      },
+      "start_seeds": [
+        941014001,
+        941014002,
+        941014003,
+        941014004,
+        941014005,
+        941014006,
+        941014007,
+        941014008,
+        941014009,
+        941014010
+      ]
+    },
+    {
+      "input_id": "case02",
+      "case_id": "de_fold_20x25_2026101402",
+      "plant_seed": 2026101402,
+      "window": {
+        "language_model": "de_fold",
+        "start": 8436,
+        "end": 9211
+      },
+      "start_seeds": [
+        941014011,
+        941014012,
+        941014013,
+        941014014,
+        941014015,
+        941014016,
+        941014017,
+        941014018,
+        941014019,
+        941014020
+      ]
+    },
+    {
+      "input_id": "case03",
+      "case_id": "fr_fold_20x25_2026101403",
+      "plant_seed": 2026101403,
+      "window": {
+        "language_model": "fr_fold",
+        "start": 1550,
+        "end": 2325
+      },
+      "start_seeds": [
+        941014021,
+        941014022,
+        941014023,
+        941014024,
+        941014025,
+        941014026,
+        941014027,
+        941014028,
+        941014029,
+        941014030
+      ]
+    },
+    {
+      "input_id": "case04",
+      "case_id": "fr_fold_20x25_2026101404",
+      "plant_seed": 2026101404,
+      "window": {
+        "language_model": "fr_fold",
+        "start": 3131,
+        "end": 3906
+      },
+      "start_seeds": [
+        941014031,
+        941014032,
+        941014033,
+        941014034,
+        941014035,
+        941014036,
+        941014037,
+        941014038,
+        941014039,
+        941014040
+      ]
+    }
+  ],
+  "geometry": {
+    "w1": 20,
+    "w2": 25,
+    "lengths": [
+      615,
+      160
+    ],
+    "convention": 0
+  },
+  "main_limits": {
+    "max_calls": 166500,
+    "max_sweeps": 10,
+    "soft_seconds": 30,
+    "hard_seconds": 40
+  },
+  "positive_limits": {
+    "max_calls": 16650,
+    "max_sweeps": 1,
+    "soft_seconds": 30,
+    "hard_seconds": 40
+  },
+  "main_profiles": 8,
+  "positive_profiles": 8,
+  "run_order": [
+    "case01_B",
+    "case01_R",
+    "case02_R",
+    "case02_B",
+    "case03_B",
+    "case03_R",
+    "case04_R",
+    "case04_B",
+    "case01_positive_B",
+    "case01_positive_R",
+    "case02_positive_R",
+    "case02_positive_B",
+    "case03_positive_B",
+    "case03_positive_R",
+    "case04_positive_R",
+    "case04_positive_B"
+  ],
+  "main_IDP_ceiling": 1332000,
+  "positive_IDP_ceiling": 133200,
+  "reference_IDP_ceiling": 32,
+  "total_IDP_ceiling": 1465232,
+  "mock_callback_ceiling": 200,
+  "mechanical_receipt": {
+    "status": "passed",
+    "attempts": 1,
+    "returncode": 0,
+    "seconds": 0.42048895778134465,
+    "mock_callback_calls": 72,
+    "mock_cap": 200,
+    "new_IDP": 0,
+    "new_RNG": 0,
+    "truth_generated": false,
+    "fixture_record": {
+      "status": "passed",
+      "fixtures": 16,
+      "mock_callback_calls": 72,
+      "new_IDP": 0,
+      "new_RNG": 0,
+      "truth_read": false,
+      "truth_generated": false
+    },
+    "stdout_sha256": "825308ce7dabb7abddace0a031cf47b8ff0cff9ccbe53eea6fa933ed58ee00ac",
+    "trace_sha256": "045930c49c673aa19e46f7ef631a21dea1db72a8bc89ff001463355b581dd109",
+    "source_sha256": "0f277d11a9c9d2eff4fe6aa9319c90dc5ca5b70a6253d11100dd24ebae02f074",
+    "binary_sha256": "4ac31cfd71943347e726b539ef3649f3474023511bed869640893ec60cdde6da"
+  },
+  "RNG_invocation_ceiling": 44,
+  "RNG_engine_call_ceiling_per_invocation": 10000,
+  "global_seconds": 600,
+  "disk_bytes": 536870912,
+  "disk_receipt_reserve_bytes": 1048576,
+  "numeric_samples": "initial and last scored candidate per16 profiles, duplicates charged,32maximum",
+  "policies": "B stops on full-sweep no acceptable EPS improvement. R takes next pre-generated independent pool start on full convergence only when another sweep remains; ten sweeps global across starts. No repeat sweep at unchanged optimum, no padding. Same166500 ceiling per main arm; actual expenditures need not equal.",
+  "pool": "All40 reserved starts generated before any search, fixed seeds, std::shuffle identity25 mt19937_64; first pool member shared by paired B/R; B reads only that member. Unused members retained and counted. No selection by scores/target/distances.",
+  "archive": "Global per-profile distinct top5, descending exact numerator then lexicographic key; all scored candidates and starts offered; duplicates charged. First source-order best tied movement. No partial admission.",
+  "primary_metric": "Exact inverse planted K2 in final top5 per arm; paired descriptive wins/losses/ties across4cases. No inferential language rates.",
+  "secondary_metrics": [
+    "ever scored, first target call, final-current equality",
+    "best archive numerator and true-key top5 at16650*j checkpoints j1..10",
+    "B output carried forward only after a normal deterministic stop, explicitly marked and with0newIDP",
+    "unique visited, starts used, restarts, complete/partial sweeps, convergence, calls, times",
+    "initial/minimum visited Hamming externally after audit only, not graph distance"
+  ],
+  "positives": "Eight privileged H2 profiles: paired B/R per case, same inverse K2 swap0/1. R pool appends9 reserved random starts, but both controls have one-sweep16650 caps, so they validate matching first-episode policy/pool/archive and not R restart transitions; independent mocks test transitions. Separate denominator, after all main, no outcome gating.",
+  "criteria": "No tuning/retry/substitution/extension. Useful recovery signal requires at least one case with R top5 success and paired B failure, no B-only success, all technical audits and8/8 privileged positives. Otherwise recovery gain not demonstrated; score/coverage differences descriptive only. Even signal is exploratory, not general superiority.",
+  "stops": "Call limit,10global sweeps,soft30s/hard40s,600s monotonic/wall deadline from before first truth generation,512MiB whole new directory including failures/receipts. First technical failure stops whole attempt with conservative call bounds; no retry/reset. No target/success stopping.",
+  "evaluation": "One external truth comparison only after root and independent saved-record replay plus32maximum numerical references and a matching target gate. No new solvers/RNG in evaluation. Scientific generation/search/reference/evaluation obey original600s deadline; zero-IDP closing audit may report saved records afterward without reopening scoring.",
+  "scope": "Four distinct new keypair seeds/segments disjoint from documented prior plant offsets, old already analyzed literary holdouts/models. Adjacent segments per DE work and separated FR segments are not IID new corpora. Known geometry/convention/model, K2 only. R leaves local search via independent start; it does not establish a path out of the same basin, acceptance of worsening moves, K1 recovery or historical BLUME decipherment.",
+  "resources": {
+    "work/crypto_escape_20261014/experiment.py": "6091ec7898335f8ffa05684509a0ec030cf5cc501dcb883958ec2af186651da1",
+    "work/crypto_escape_20261014/escape.cpp": "0f277d11a9c9d2eff4fe6aa9319c90dc5ca5b70a6253d11100dd24ebae02f074",
+    "work/crypto_escape_20261014/escape": "4ac31cfd71943347e726b539ef3649f3474023511bed869640893ec60cdde6da",
+    "work/crypto_escape_20261014/generate.cpp": "983f3d3cdec759e54ea998a32d35be9f937f80ea1cf408b3a02165c329750dbd",
+    "work/crypto_escape_20261014/generate": "1569e8e5ccf6d801f7185a3e8be7d12b9e637132cd571c9cdc4921ad23fe2114",
+    "work/crypto_escape_20261014/exact_scorer.h": "781845de2dcf55b24ed342fb74f24590d8e6e7d33c1b78756d6cbe78defcb097",
+    "work/crypto_escape_20261014/moves.json": "75fb40f3eccf7f41c310c588e4ea8b38da77192dd324bb11afc68ed61ff64277",
+    "work/crypto_escape_20261014/numeric_reference.py": "d1faca5a84ff8f62c8504212e5e0ee258c4a90a87defba98f0ae6a425a8ec103",
+    "work/crypto_escape_20261014/audit_records.py": "a6ebb9d1ad007304a801ab835b1528bf7030a1da4bedfa85c260062c400e26ef",
+    "work/crypto_escape_20261014/evaluate_external.py": "56f9940958e49a361163ca87a6b27293b358671c01dce7284dd552e22a00d32b",
+    "work/crypto_escape_20261014/PLAN.txt": "7741456b353332c7181657267b41b490c2ec687799a25030bf3d7dc3df54a302",
+    "work/crypto_escape_20261014/ATTRIBUTION.txt": "6b06fd449075070b0271a09f4448afe503039df58ae239c362786f36cccf01b9",
+    "work/crypto_escape_20261014/LICENSE-CrypTool-2.txt": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "work/crypto_escape_20261014/reservation.json": "dfa6ed67b7b7e6876937f4247237959e73ab28bc67f8d5788c5b5d14b91ff297",
+    "work/crypto_escape_20261014/build_receipts.json": "2204fc4298b94087811e903895b007ae6d96fbc20cb9f8713078bae881a37902",
+    "work/crypto_escape_20261014/controls_receipt.json": "1c0b6dc3df0c1114a5fc00415cb11a648132a6d0dcd27106a804190e4f44a2e9",
+    "work/crypto_escape_20261014/protected_before.json": "3cbd0ed02506d5d619934cd361ee2c0ec3d4f564d5e56e66df89188f38b8de3b",
+    "work/crypto_escape_20261014/preparation_validation.json": "fc9f17019908479ee0c41d4f40a1d6881293cc625549230cac421a4fbe95fb27",
+    "work/crypto_escape_20261014/controls_stdout.jsonl": "825308ce7dabb7abddace0a031cf47b8ff0cff9ccbe53eea6fa933ed58ee00ac",
+    "work/crypto_escape_20261014/controls_trace.log": "045930c49c673aa19e46f7ef631a21dea1db72a8bc89ff001463355b581dd109",
+    "work/crypto_escape_20261014/preflight_attempts.json": "122c61a3ebaa3f02ba78685cc915c042c747af07fc11cc77895d2b379c75695e",
+    "work/crypto_escape_20261014/preflight_reads.log": "bfc52b3220615516fdb856159b604d4ca0e56d438c24cb97a84f12d6681db137",
+    "work/crypto_escape_20261014/review/independent_records.py": "4f4e56378c2018f77535516e220bc6ba14d3979d0c63a921e81a1dff0e383c83",
+    "work/crypto_escape_20261014/finalize_preparation.py": "5f1dc56bf428b8fb1333d3331ef29a191ba32be14b651bc68e49f0ec9e68a321",
+    "work/phase4_crypto/source_moves.h": "67a616c8911eea84dbcd77c8c0bb7b8fd0197809f8d6d0ffdbedb17a5a71c2ed",
+    "work/phase3_crypto/ict_search.h": "4167f43147969f6d3b2d943fb85a5ad306073098b4344d501d8f05f9e0bb57af",
+    "work/crypto/double_search.cpp": "445afbaf9f85c17c0661515634ee16a58dced5da80e15e0b54ea8868a093fefe",
+    "work/phase5_language/de_fold/model.bin": "ef650af02cfccb10ccafe5ccc69148e28c8d525cc52f816ef0a1a6f47576294b",
+    "work/phase5_language/de_fold/holdout.txt": "b2e409c67bb6fee689fdc2f90dfb30726afff06a59a351bfeadcd78af0616d6a",
+    "work/phase5_language/de_fold/provenance.json": "ba06f68601c29ebb1c09eed5951f87983d9175be05071beefee5f5b3364eb371",
+    "work/phase5_language/fr_fold/model.bin": "0b16044142ef82e6c809172a4981a1eb838a96da6caf4e301fe810e66143c268",
+    "work/phase5_language/fr_fold/holdout.txt": "75d3431c2c204effff5ad366c8f2584cff40f259715a6b8e5258290ef78ebed7",
+    "work/phase5_language/fr_fold/provenance.json": "439e2da5126db2601d8b3deee17e668122f4a826c06cbc26f68716412599ea7a",
+    "work/crypto_escape_20261014/preparation_extension.json": "aac460b5ede8f8d9a3c4425617af46a1f49c40fa2d88739644f412b45f557efa",
+    "work/crypto_escape_20261014/preparation_final_receipt.json": "0ef7bcf809242c0b999a4ed140c102afe6e2779109ddcc3edf30d18d4b6e1221",
+    "work/crypto_escape_20261014/preflight2_stdout.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "work/crypto_escape_20261014/preflight2_stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "independent_saved_record_audit_seconds": 120,
+  "protected_inventory_scope": "Selected old scientific plans/evaluation/manifest/sources and phase18 report/reservations/science receipt; largeCSV/publiccopies outside protected hash inventory. No old artifacts written.",
+  "preparation_preflight_attempts": {
+    "attempts": [
+      {
+        "attempt": 1,
+        "status": "interrupted_before_reservation",
+        "exit_code": 130,
+        "reason": "Source file read did not finish within approximately6minutes; traceback at prepare p.read_text(errors=replace). File identity not logged in this attempt. No reservation/build/controls/plan existed at interruption.",
+        "new_IDP": 0,
+        "new_RNG": 0,
+        "new_truth": 0,
+        "compilations": 0,
+        "mock_callbacks": 0,
+        "scientific_attempts": 0,
+        "source_sha256_at_start": "not_recorded; preparation source edits occurred before any scientific gate"
+      },
+      {
+        "attempt": 2,
+        "status": "timed_out",
+        "source_sha256": "recorded in final resources; independent review pending",
+        "new_IDP": 0,
+        "new_RNG": 0,
+        "new_truth": 0,
+        "scientific_attempts": 0,
+        "hard_seconds": 150,
+        "returncode": 124,
+        "seconds": 150.00845441711135
+      }
+    ]
+  },
+  "preparation_extension": {
+    "status": "explicit_parent_authorization_received_before_extension",
+    "received_at_utc": "2026-10-14T09:52:07.699183+00:00",
+    "authorization": "Root authorized10additional minutes ONLY for preparation, with0IDP/RNG/truth before scientific execution; reservations and scientific ceilings fixed.",
+    "original_preparation_minutes": 30,
+    "additional_preparation_minutes": 10,
+    "scientific_IDP_ceiling_unchanged": 1465232,
+    "scientific_seconds_ceiling_unchanged": 600,
+    "new_IDP": 0,
+    "new_RNG": 0,
+    "new_truth": 0
+  },
+  "preparation_final_receipt_path": "work/crypto_escape_20261014/preparation_final_receipt.json",
+  "preparation_scientific_attempts": 0,
+  "preparation_compilations": 2,
+  "preparation_mock_attempts": 1,
+  "preparation_mock_callbacks": 72,
+  "preparation_failures": "One initial syntax-check failure corrected before compile; preflight1 interrupted before reserve/build/mocks, preflight2 timed out after initial reservation before build/mocks. Sources/guards/parsers refined before truth with receipts; no redraw/rescore/recompile/mock repeat.",
+  "numeric_gate": "Root AND independent saved-record audits must both pass on identical manifest and all sealed resources verify before any numerical reference."
+}

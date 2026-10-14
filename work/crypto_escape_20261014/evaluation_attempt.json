@@ -1,0 +1,8 @@
+{
+  "status": "completed",
+  "manifest_sha256": "c1ba229965c3a334d3b2e66719da6c98d2623f42e10c66cff60bb64fc3c73c4c",
+  "evaluation_sha256": "5d07ced05c973755a389127805a1baa27db00b89dce853f68a6074d225ae88b0",
+  "new_IDP": 0,
+  "new_RNG": 0,
+  "truth_opened": true
+}

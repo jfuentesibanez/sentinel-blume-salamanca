@@ -1,0 +1,28 @@
+{
+  "status": "finalized_before_any_scientific_gate",
+  "prior_draft_plan_sha256": "4ee0182c6e3e8881fe72314144c4df238a8b5c9b2cb5e712851e52aeb298cd20",
+  "final_plan_sha256": "280d88826f46782a6b4e7b78a3787dc2192add244ab076b8f3a0ea79ba4da439",
+  "amendment": "Added preparation extension, completed final syntax/copy checks and exact selected protection scope; cases/seeds/metrics/budgets/policies unchanged.",
+  "resources_count": 37,
+  "new_IDP": 0,
+  "new_RNG": 0,
+  "new_truth": 0,
+  "revisions": [
+    {
+      "prior_plan_sha256": "57502f4df7d7f6cfacc7431ca26bada01788f2cc15b969146e407d75fbb3cc92",
+      "final_plan_sha256": "3c754a7f460168b86e825efa224e76c3a0a574669739d58f8ba1f1b9ce5bdc3b",
+      "reason": "Final pre-truth parser/deadline/cost checks and definitive independent auditor hash; panel/seed/policy/metric/scientific ceilings unchanged",
+      "new_IDP": 0,
+      "new_RNG": 0,
+      "new_truth": 0
+    },
+    {
+      "prior_plan_sha256": "3c754a7f460168b86e825efa224e76c3a0a574669739d58f8ba1f1b9ce5bdc3b",
+      "final_plan_sha256": "280d88826f46782a6b4e7b78a3787dc2192add244ab076b8f3a0ea79ba4da439",
+      "reason": "Final numeric double-audit gate; no panel/policy/seed/budget change, no compilation/mock repeat. Source edits stopped before this announcement.",
+      "new_IDP": 0,
+      "new_RNG": 0,
+      "new_truth": 0
+    }
+  ]
+}

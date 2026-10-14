@@ -1,0 +1,10 @@
+{
+  "root_approved": true,
+  "independent_approved": true,
+  "manifest_sha256": "c1ba229965c3a334d3b2e66719da6c98d2623f42e10c66cff60bb64fc3c73c4c",
+  "plan_sha256": "280d88826f46782a6b4e7b78a3787dc2192add244ab076b8f3a0ea79ba4da439",
+  "records_root_sha256": "f4faf6ae29d05b96b040548505beaa5cc08d0a50aceb8876dcbae1b5cd4c41df",
+  "records_independent_sha256": "014c3738148140618d07843f1d16840cd9029d3728d425438c06bc6a321e5cbf",
+  "numeric_sha256": "602a8d7b93e9a5c99fec4e1071af617d71e763e1940330f04e00ad56fc1ef34b",
+  "scope": "Recorded-data and32direct numerical checks passed; one external truth comparison with zero new scoring/RNG only within original scientific deadline."
+}

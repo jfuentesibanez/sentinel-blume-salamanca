@@ -1,0 +1,26 @@
+REVISIÓN INDEPENDIENTE DE RESULTADOS E INFORME — 14 de octubre de 2026
+
+Estado: aprobado sin correcciones sustantivas. Esta revisión leyó sólo metadatos, puertas, recibos, resultados ya evaluados y el informe. No abrió archivos de verdad, no releyó CSV, no repitió auditorías y no ejecutó scorer, solver, helpers o RNG: 0 IDP y 0 RNG nuevos.
+
+Informe revisado: outputs/Sentinel_BLUME_reinicios_2026-10-14.txt
+SHA256 ed62217b073a7d722943fbd79504684f5b7fc1f4a9b2e2fc3c8118692102ec3e
+Evaluation SHA256 5d07ced05c973755a389127805a1baa27db00b89dce853f68a6074d225ae88b0
+Manifest SHA256 c1ba229965c3a334d3b2e66719da6c98d2623f42e10c66cff60bb64fc3c73c4c
+Plan SHA256 280d88826f46782a6b4e7b78a3787dc2192add244ab076b8f3a0ea79ba4da439
+
+Las puertas de ejecución y de comparación externa concuerdan con esos hashes. Los dos recibos de registros están pasados sobre el mismo manifest; el recibo numérico acredita 32 referencias y cero legacy. evaluation_attempt acredita una única evaluación externa terminada, con 0 IDP y 0 RNG nuevos. El manifest conservó sus placeholders reference_calls_started=0 y truth_evaluated=false: el informe identifica correctamente numeric_receipt.json y evaluation/evaluation_attempt como autoridades del cierre.
+
+Resultados confirmados:
+- Cuatro pares sintéticos nuevos: B 0/4 y R 0/4 para K2 exacta en top5 final, alguna vez puntuada y estado final. Los cuatro pares dieron ninguna recuperación.
+- B usó cuatro inicios, 13 barridos completos y 216.441 IDP. Las cuatro rutas terminaron converged.
+- R usó 13 inicios anidados en cuatro casos, con nueve reinicios, 40 barridos completos y 665.973 IDP. Las cuatro rutas terminaron sweep_limit tras diez barridos globales. Los 13 inicios no son 13 casos IID.
+- No hubo barridos parciales ni cortes temporales en las principales. Los techos asignados fueron iguales; los consumos reales fueron distintos. No hubo puntuaciones de relleno para igualarlos.
+- Los ocho positivos son clones B/R de cuatro casos, con arranque privilegiado H2 y denominador separado. Todos puntuaron K2, la archivaron en rango 1 y la adoptaron en la llamada 16.650. Pararon por call_limit sin barrido posterior a la adopción ni convergencia observada. No acreditan estabilidad o recuperación desde azar.
+- Coste total conocido: 882.414 principales + 133.200 positivos + 32 referencias = 1.015.646 IDP, bajo el techo 1.465.232. Las 44 invocaciones/streams y 1.592 llamadas al motor RNG se conservan en los recibos; la única suite mecánica tuvo 16 fixtures y 72 callbacks.
+- El máximo ya guardado del archivo R supera al de B en los casos 02, 03 y 04 y coincide en 01. Es descripción del objetivo; no es una ventaja de recuperación. El arrastre de curvas usa resultados guardados y 0 IDP nuevo.
+
+El informe refleja el criterio previo de señal útil como falso. No afirma superioridad general, tasas por idioma, escape de una misma cuenca, imposibilidad de doble transposición, recuperación de K1 o descifrado histórico. Cierra el panel conocido y no autoriza ampliarlo.
+
+Los tiempos y la protección están expresados con su alcance: generación/rutas a +55,933 s, evaluación registrada por el cierre a +277,615 s bajo el reloj científico original de 600 s; 207.442.765 bytes observados al cerrar rutas, antes de recibos posteriores. Se declaran los 37 recursos y 34 archivos previos seleccionados, sin atribuir una verificación universal a los CSV, copias públicas o todo ROOT. Los errores anteriores a verdad y la ampliación sólo de preparación están conservados y distinguidos de la única ejecución científica.
+
+No he editado el informe ni fuentes selladas. No quedan observaciones pendientes para el cierre científico.

@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "attempts": 1,
+  "returncode": 0,
+  "seconds": 0.42048895778134465,
+  "mock_callback_calls": 72,
+  "mock_cap": 200,
+  "new_IDP": 0,
+  "new_RNG": 0,
+  "truth_generated": false,
+  "fixture_record": {
+    "status": "passed",
+    "fixtures": 16,
+    "mock_callback_calls": 72,
+    "new_IDP": 0,
+    "new_RNG": 0,
+    "truth_read": false,
+    "truth_generated": false
+  },
+  "stdout_sha256": "825308ce7dabb7abddace0a031cf47b8ff0cff9ccbe53eea6fa933ed58ee00ac",
+  "trace_sha256": "045930c49c673aa19e46f7ef631a21dea1db72a8bc89ff001463355b581dd109",
+  "source_sha256": "0f277d11a9c9d2eff4fe6aa9319c90dc5ca5b70a6253d11100dd24ebae02f074",
+  "binary_sha256": "4ac31cfd71943347e726b539ef3649f3474023511bed869640893ec60cdde6da"
+}
